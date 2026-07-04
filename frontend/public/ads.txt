@@ -1,0 +1,4 @@
+// ============================================
+// frontend/public/ads.txt
+// ============================================
+google.com, pub-xxxxxxxxxxxxxxx, DIRECT, f08c47fec0942fa0
